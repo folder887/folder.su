@@ -4,11 +4,9 @@ import { useRef, useState, useEffect, useCallback } from 'react'
 import gsap from 'gsap'
 
 const SERVICES = [
-  { id: 'studio',  label: 'Studio',    sub: 'Дизайн & разработка',       url: '/studio',  num: '01' },
-  { id: 'news',    label: 'Новости',   sub: 'Обновления & анонсы',        url: '/news',    num: '02' },
-  { id: 'lab',     label: 'Lab',       sub: 'Эксперименты & исследования', url: '/lab',     num: '03' },
-  { id: 'archive', label: 'Archive',   sub: 'Архив проектов',              url: '/archive', num: '04' },
-  { id: 'about',   label: 'О нас',     sub: 'Контакт & инфо',             url: '/about',   num: '05' },
+  { id: 'news',    label: 'Новости',   sub: 'Обновления & анонсы',        url: '/news',    num: '01' },
+  { id: 'diptype', label: 'DipType',   sub: 'Дипломные работы',            url: '/diptype', num: '02' },
+  { id: 'about',   label: 'О нас',     sub: 'Контакт & инфо',             url: '/about',   num: '03' },
 ]
 
 export default function ServiceHub() {
@@ -122,7 +120,7 @@ export default function ServiceHub() {
           <span className="font-black text-[1.1rem] tracking-[-0.04em] select-none">folder.su</span>
           <div className="flex items-center gap-6">
             <span className="hidden sm:block text-[0.65rem] font-semibold tracking-[0.22em] text-black/30 uppercase">Хаб</span>
-            <span className="text-[0.65rem] font-semibold tracking-[0.22em] text-black/30 uppercase">2025</span>
+            <span className="text-[0.65rem] font-semibold tracking-[0.22em] text-black/30 uppercase">2026</span>
           </div>
         </header>
 
@@ -253,7 +251,7 @@ export default function ServiceHub() {
 
         {/* footer */}
         <footer className="flex items-center justify-between px-8 md:px-12 py-4 border-t border-black/[0.05]">
-          <span className="text-[0.6rem] text-black/25 font-medium">© folder.su — 2025</span>
+          <span className="text-[0.6rem] text-black/25 font-medium">© folder.su — 2026</span>
           <span className="text-[0.6rem] font-mono text-black/25">folder.su{svc.url}</span>
         </footer>
       </div>
