@@ -132,22 +132,6 @@ export default function ServiceHub() {
           {/* ── left stage ── */}
           <div className="flex-1 relative flex flex-col justify-center px-8 md:px-14 lg:px-20 overflow-hidden">
 
-            {/* static glass-cut decorative lines */}
-            <div className="absolute inset-0 pointer-events-none overflow-hidden">
-              <div style={{
-                position: 'absolute', top: 0, left: '52%',
-                width: 1.5, height: '115%',
-                transform: 'rotate(11deg) translateY(-7%)',
-                background: 'linear-gradient(to bottom, transparent 0%, rgba(255,255,255,0.85) 30%, rgba(255,255,255,0.95) 50%, rgba(255,255,255,0.85) 70%, transparent 100%)',
-              }} />
-              <div style={{
-                position: 'absolute', top: 0, left: '53.5%',
-                width: 0.5, height: '115%',
-                transform: 'rotate(11deg) translateY(-7%)',
-                background: 'linear-gradient(to bottom, transparent 5%, rgba(255,255,255,0.55) 40%, rgba(255,255,255,0.55) 60%, transparent 95%)',
-              }} />
-            </div>
-
             {/* sweeping blade on transition */}
             <div
               ref={bladeRef}
