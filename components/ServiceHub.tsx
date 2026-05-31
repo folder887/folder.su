@@ -28,6 +28,7 @@ export default function ServiceHub() {
   // atmosphere orb drift
   useEffect(() => {
     const o = { ease: 'sine.inOut' as const, repeat: -1, yoyo: true }
+    gsap.set(bladeRef.current, { xPercent: -110 })
     gsap.to(orb1Ref.current, { x: 60, y: -40, duration: 9, ...o })
     gsap.to(orb2Ref.current, { x: -50, y: 35, duration: 12, delay: 2, ...o })
     gsap.to(orb3Ref.current, { x: 35, y: 55, duration: 10, delay: 5, ...o })
@@ -130,13 +131,13 @@ export default function ServiceHub() {
           {/* ── left stage ── */}
           <div className="flex-1 relative flex flex-col justify-center px-8 md:px-14 lg:px-20 overflow-hidden">
 
-            {/* sweeping blade on transition */}
+            {/* sweeping blade on transition — hidden off-screen until animated */}
             <div
               ref={bladeRef}
               className="absolute inset-y-0 pointer-events-none"
               style={{
                 width: 18,
-                transform: 'skewX(-7deg)',
+                transform: 'skewX(-7deg) translateX(-110%)',
                 background: 'linear-gradient(90deg, transparent, rgba(255,255,255,0.88) 40%, rgba(255,255,255,0.96) 50%, rgba(255,255,255,0.88) 60%, transparent)',
                 filter: 'blur(1px)',
                 zIndex: 20,
